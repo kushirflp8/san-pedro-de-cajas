@@ -785,7 +785,7 @@
             items.forEach(function (el) { el.classList.remove('is-active'); });
             li.classList.add('is-active');
             error.textContent = '';
-            player.src = li.getAttribute('data-src');
+            player.src = li.getAttribute('data-src') + '?v=2';
             title.textContent = li.getAttribute('data-title');
             artist.textContent = [li.getAttribute('data-artist'), li.getAttribute('data-genre')].filter(Boolean).join(' · ');
             if (autoplay) player.play().catch(function () {});
